@@ -2,7 +2,7 @@
 
 Base de datos relacional en Microsoft Access para controlar el stock de productos por lote, registrar entradas y salidas, y rastrear el recorrido de cada lote desde el proveedor hasta su destino.
 
-![Menú principal](imagenes/menu_principal.png)
+![Menú principal]
 
 ## Problema
 
@@ -19,7 +19,7 @@ Un sistema en Access con tablas relacionadas, consultas que calculan el stock, u
 
 ## Modelo de datos
 
-![Relaciones](imagenes/relaciones.png)
+![Relaciones]
 
 | Tabla | Descripción |
 |---|---|
@@ -39,8 +39,7 @@ Relaciones uno a muchos con integridad referencial: Productos → Lotes, Proveed
 - `qry_PorVencer`: lotes con stock que vencen en los próximos 30 días o ya vencieron.
 - `qry_Trazabilidad`: historial completo de un lote (proveedor, fecha de ingreso y cada movimiento con su destino). Pide el número de lote al ejecutarse.
 
-![Trazabilidad del lote 1](imagenes/trazabilidad_lote1.png)
-
+![Trazabilidad del lote 1]
 **Formulario**
 
 - `frm_RegistrarMovimiento`: registro de entradas y salidas con lista desplegable de lotes (muestra producto y stock), tipo de movimiento restringido a Entrada o Salida y fecha automática. Está en modo de solo entrada de datos para proteger los registros existentes.
